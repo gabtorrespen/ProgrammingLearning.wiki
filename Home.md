@@ -1,1 +1,1 @@
-Welcome to the ProgrammingLearning wiki!
+Welcome to the ProgrammingLearning wiki
